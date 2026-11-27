@@ -24,10 +24,11 @@ author:
   name             : "Sizhe Tang"
   avatar           : "images/profile.jpg"
   bio              : "Third-year PhD Candidate @ George Washington University"
-  location         : "Santa Clara, CA, USA"
+  location         : "San Jose, CA, USA"
   employer         :
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=XrAl4vgAAAAJ"
+  cv               : "/files/CV.pdf"
   email            : "s.tang1@email.gwu.edu"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :

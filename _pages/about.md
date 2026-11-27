@@ -139,7 +139,7 @@ Yu Li, **Sizhe Tang**, Tian Lan. [*Reason in Chains, Learn in Trees: Self-Rectif
 </div>
 
 # 💼 Experience
-- *2026.08 - Present*, Research Intern, **AMD GenAI**.
+- *2026.08 - Present*, Research Intern, **AMD GenAI**, San Jose, CA.
 <!-- TODO: 可补充 AMD 地点和工作内容 -->
 - *2026.05 - 2026.08*, Applied Scientist Intern, **Amazon AWS AI**, Santa Clara, CA.
   - Working on web and coding agents (LLM-based autonomous agents).
