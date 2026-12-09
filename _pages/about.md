@@ -28,6 +28,7 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 I will join <img class="org-logo org-logo-google" src="/images/logos/google.svg" alt="Google">**Google Cloud AI** as a Student Researcher (Jan – Apr 2027, Sunnyvale, CA).
 - *2026.08*: &nbsp;🎉 I joined <img class="org-logo org-logo-amd" src="/images/logos/amd.svg?v=2" alt="AMD">**AMD GenAI** as a Research Intern.
 - *2026.06*: &nbsp;🎉 [**Agent Alpha**](https://arxiv.org/abs/2602.02995) <span class="first-author">first author</span> accepted to **COLM 2026** (score: <span style="color:red">778</span>).
 - *2026.05*: &nbsp;🎉 [**NonZero**](https://arxiv.org/abs/2605.00751) <span class="first-author">first author</span> accepted to **ICML 2026** (<span style="color:red">Spotlight</span>).
@@ -71,6 +72,7 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
 }
 .org-logo-amd { height: 0.9em;  vertical-align: -0.05em; }
 .org-logo-aws { height: 1.18em; vertical-align: -0.44em; }
+.org-logo-google { height: 1em; vertical-align: -0.14em; }
 
 /* News 里的「一作」标记 */
 .first-author {
