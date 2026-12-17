@@ -28,6 +28,7 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 [**Beyond Next-Screen Prediction**](https://arxiv.org/abs/2610.24372) <span class="first-author">first author</span> accepted to **ICLR 2027**.
 - *2026.12*: &nbsp;🎉 I will join <img class="org-logo org-logo-google" src="/images/logos/google.svg" alt="Google">**Google Cloud AI** as a Student Researcher (Jan – Apr 2027, Sunnyvale, CA).
 - *2026.08*: &nbsp;🎉 I joined <img class="org-logo org-logo-amd" src="/images/logos/amd.svg?v=2" alt="AMD">**AMD GenAI** as a Research Intern.
 - *2026.06*: &nbsp;🎉 [**Agent Alpha**](https://arxiv.org/abs/2602.02995) <span class="first-author">first author</span> accepted to **COLM 2026** (score: <span style="color:red">778</span>).
@@ -94,6 +95,15 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
   #main .page    { width: 86%; margin: 0; padding-left: 1.25em; }
 }
 </style>
+
+<div class="pub-card" markdown="1">
+
+<span class="tag tag-cua">Computer-Use Agent</span>
+
+**Sizhe Tang**, Hanhan Zhou, Jeffrey Svajlenko, Rashmi Gangadharaiah. [*Beyond Next-Screen Prediction: The Decision Value of GUI World Models*](https://arxiv.org/abs/2610.24372). **ICLR 2027**.
+
+<span class="pub-desc">Measures the decision value of GUI world models and introduces Direct Action Ranking (DAR), which beats world-model lookahead on AndroidWorld.</span>
+</div>
 
 <div class="pub-card" markdown="1">
 
